@@ -1,5 +1,13 @@
 # Sillocta · Maison de Decants
 
+> **Sillocta** is a production e-commerce storefront for perfume decants,
+> built and maintained solo. Catalog, collections, favorites, cart, 26
+> individual product pages and WhatsApp checkout. Dependency-light
+> (Node 22, no production dependencies), 35 automated tests, security
+> headers, SEO, CI on every push and PR, deployed on Vercel.
+> Other small retailers can fork it to launch a store without platform fees.
+> Licensed under MIT — see `LICENSE`.
+
 Loja de decants com catálogo, coleções, favoritos, sacola, 26 páginas individuais de perfumes e pedidos pelo WhatsApp.
 
 ## Publicação
